@@ -1,4 +1,9 @@
 # Icon Rating Bar
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hegdev2026/icon_ratingbar/main/doc/demo.gif" alt="icon_ratingbar demo">
+</p>
+
 ![icon_rating_bar1](https://github.com/user-attachments/assets/d72f66ee-fecc-4090-8f47-521e5043e993)
 
 Demo video:
